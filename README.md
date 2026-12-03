@@ -25,9 +25,9 @@ Details zu Features, Befehlen und Konfiguration stehen in der README des jeweili
 ## Gemeinsame Konventionen
 
 - Permissions folgen dem Schema `easysystems.<plugin>.<action>`.
-- Admin-Befehle sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl".
+- Admin-Befehle von EasyBans, EasyLogs, EasyMaintenance, EasyStats und EasyTweaks sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl". EasyVanish meldet stattdessen fehlende Rechte.
 - Alles ist auf Deutsch und in der du-Form gehalten.
-- Texte nutzen ausschließlich MiniMessage.
+- Texte nutzen MiniMessage statt Legacy-Farbcodes (Ausnahme: EasyHelp liest in der Config zusätzlich `&`-Codes).
 - Einheitlicher Chat-Prefix `PluginName ┃` (Prefix in Gold, Text grau, Werte gelb, Erfolg grün, Fehler rot).
 - Einheitliche Sounds für Erfolg, Fehler und Klicks in Menüs.
 - Einheitlicher GUI-Stil: dunkelgrauer Titel, graue Glas-Füllung, Navigation (Seite vor/zurück, Zurück, Schließen) an festen Slots.
@@ -51,8 +51,11 @@ Alle Plugins nacheinander bauen (Repos vorher nebeneinander klonen):
 ```bash
 export JAVA_HOME=<JDK 25>
 for p in EasyBans EasyDeathCount EasyHelp EasyLogs EasyMaintenance EasyStats EasyTeams EasyTweaks EasyVanish; do
-  (cd "$p" && mvn clean package) || break
+  (cd "$p" && mvn clean package) || failed="$failed $p"
 done
+[ -z "$failed" ] || echo "Fehlgeschlagen:$failed"
 ```
+
+Schlägt ein Build fehl, laufen die übrigen weiter; am Ende werden die fehlgeschlagenen Plugins aufgelistet.
 
 Die fertigen Jars liegen jeweils unter `<Plugin>/target/`.
