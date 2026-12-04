@@ -25,7 +25,7 @@ Details zu Features, Befehlen und Konfiguration stehen in der README des jeweili
 ## Gemeinsame Konventionen
 
 - Permissions folgen dem Schema `easysystems.<plugin>.<action>`.
-- Admin-Befehle von EasyBans, EasyLogs, EasyMaintenance, EasyStats und EasyTweaks sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl". EasyVanish meldet stattdessen fehlende Rechte.
+- Admin-Befehle von EasyBans, EasyLogs, EasyMaintenance, EasyStats, EasyTweaks und EasyVanish sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl".
 - Alles ist auf Deutsch und in der du-Form gehalten.
 - Texte nutzen MiniMessage statt Legacy-Farbcodes (Ausnahme: EasyHelp liest in der Config zusätzlich `&`-Codes).
 - Einheitlicher Chat-Prefix `PluginName ┃` (Prefix in Gold, Text grau, Werte gelb, Erfolg grün, Fehler rot).
