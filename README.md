@@ -14,11 +14,11 @@ EasySystems ist eine Familie kleiner, einheitlicher Paper-Plugins für einen SMP
 | [EasyDeathCount](https://github.com/GGIvcx/EasyDeathCount) | Todeszähler in der Tablist | keine | keine |
 | [EasyHelp](https://github.com/GGIvcx/EasyHelp) | Frei konfigurierbare Hilfe-Seite für `/help` | `/help` | keine |
 | [EasyLogs](https://github.com/GGIvcx/EasyLogs) | Chat, Befehle und Beitritte in Tagesdateien, durchsuchbar im Spiel | `/logs` | keine |
-| [EasyMaintenance](https://github.com/GGIvcx/EasyMaintenance) | Einfacher Wartungsmodus für den Server | `/wartung` | keine |
+| [EasyMaintenance](https://github.com/GGIvcx/EasyMaintenance) | Einfacher Wartungsmodus für den Server | `/maintenance` | keine |
 | [EasyStats](https://github.com/GGIvcx/EasyStats) | Spielerstatistiken und Bestenlisten | `/stats` | keine |
 | [EasyTeams](https://github.com/GGIvcx/EasyTeams) | Teamverwaltung per Menü auf Basis von LuckPerms | `/team`, `/tc` | LuckPerms |
 | [EasyTweaks](https://github.com/GGIvcx/EasyTweaks) | Sammlung kleiner Tweaks, die einzeln zu klein für ein eigenes Plugin wären | `/easytweaks` | keine |
-| [EasyVanish](https://github.com/GGIvcx/EasyVanish) | Unsichtbar sein, ohne Spuren zu hinterlassen | `/v`, `/vlist`, `/vsettings` | LuckPerms |
+| [EasyVanish](https://github.com/GGIvcx/EasyVanish) | Unsichtbar sein, ohne Spuren zu hinterlassen | `/v`, `/vlist`, `/vsettings` | LuckPerms (optional, für den Suffix-Modus) |
 
 Details zu Features, Befehlen und Konfiguration stehen in der README des jeweiligen Plugins.
 
@@ -26,16 +26,16 @@ Details zu Features, Befehlen und Konfiguration stehen in der README des jeweili
 
 - Permissions folgen dem Schema `easysystems.<plugin>.<action>`.
 - Admin-Befehle von EasyBans, EasyLogs, EasyMaintenance, EasyStats, EasyTweaks und EasyVanish sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl".
-- Alles ist auf Deutsch und in der du-Form gehalten.
+- Alle Texte im Spiel und in der Konsole sind standardmäßig auf Englisch; die READMEs sind auf Deutsch, die Modrinth-Beschreibungen (`MODRINTH.md`) auf Englisch.
 - Texte nutzen MiniMessage statt Legacy-Farbcodes (Ausnahme: EasyHelp liest in der Config zusätzlich `&`-Codes).
 - Einheitlicher Chat-Prefix `PluginName ┃` (Prefix in Gold, Text grau, Werte gelb, Erfolg grün, Fehler rot).
 - Einheitliche Sounds für Erfolg, Fehler und Klicks in Menüs.
-- Einheitlicher GUI-Stil: dunkelgrauer Titel, graue Glas-Füllung, Navigation (Seite vor/zurück, Zurück, Schließen) an festen Slots.
+- Einheitlicher GUI-Stil: dunkelgrauer Titel, graue Glas-Füllung, Navigation (Previous page / Next page, Back, Close) an festen Slots.
 
 ## Installation
 
 1. Die gewünschten Plugin-Jars in den Ordner `plugins/` des Servers legen.
-2. [LuckPerms](https://luckperms.net/) installieren, falls EasyTeams oder EasyVanish verwendet wird.
+2. [LuckPerms](https://luckperms.net/) installieren, falls EasyTeams verwendet wird (für EasyVanish optional, für den optionalen LuckPerms-Suffix-Modus).
 3. Server neu starten.
 
 ## Build
