@@ -26,7 +26,7 @@ Details zu Features, Befehlen und Konfiguration stehen in der README des jeweili
 
 - Permissions folgen dem Schema `easysystems.<plugin>.<action>`.
 - Admin-Befehle von EasyBans, EasyLogs, EasyMaintenance, EasyStats, EasyTweaks und EasyVanish sind für Spieler ohne Berechtigung unsichtbar; sie bekommen die Meldung "unbekannter Befehl".
-- Alle Texte im Spiel und in der Konsole sind standardmäßig auf Englisch; die READMEs sind auf Deutsch, die Modrinth-Beschreibungen (`MODRINTH.md`) auf Englisch.
+- Alle Texte im Spiel und in der Konsole sind standardmäßig auf Englisch; die READMEs sind auf Deutsch, die Modrinth-Beschreibungen auf Englisch.
 - Texte nutzen MiniMessage statt Legacy-Farbcodes (Ausnahme: EasyHelp liest in der Config zusätzlich `&`-Codes).
 - Einheitlicher Chat-Prefix `PluginName ┃` (Prefix in Gold, Text grau, Werte gelb, Erfolg grün, Fehler rot).
 - Einheitliche Sounds für Erfolg, Fehler und Klicks in Menüs.
